@@ -1,0 +1,1 @@
+web: gunicorn vrconfig.wsgi --log-file -
